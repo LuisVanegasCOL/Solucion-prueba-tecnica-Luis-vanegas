@@ -1,0 +1,28 @@
+# Python
+**/__pycache__/**
+**/*.pyc
+**/.pytest_cache/**
+**/.mypy_cache/**
+
+# Virtual envs
+**/venv/**
+**/.venv/**
+
+# Node/Frontend
+**/node_modules/**
+**/dist/**
+**/build/**
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env/DB
+**/.env
+**/.env.*
+**/db.sqlite3
+
+# Logs
+**/*.log
